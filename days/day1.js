@@ -1,4 +1,4 @@
-const text = await Bun.file("./day1.txt").text();
+const text = await Bun.file("../input/day1.txt").text();
 const i = text.trim().split("\n").map(Number);
 
 let x,y,z,n,m=new Map
